@@ -1,0 +1,124 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.header-container{
+  display: flex;
+  align-items: flex-end;
+  background-image: url(\src\assets\react.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: black;
+  background-size: 110px;
+  height: 200px;
+  width: 100%;
+  color: white;
+  
+}
+h1{
+  padding: 10px 20px;
+}
+.input-container{
+  display: flex;
+  justify-content: center;
+}
+input{
+  width: 80%;
+  height: 50px;
+  border-radius: 30px;
+  margin-top: 20px;
+  outline: none;
+  font-size: 20px;
+  padding: 0 20px;
+  background-color: #ffffff;
+
+}
+.card-container{
+  width: 100%;
+  height: 190px;
+  display: flex;
+  background-color: rgb(228, 223, 223);
+  margin-top: 40px;
+}
+.card{
+  display: flex;
+  padding: 10px 20px;
+}
+.card img{
+  width: 200px;
+  height: auto;
+  border-radius: 20px;
+  /* background-color: black; */
+}
+.group{
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+}
+.group p {
+  font-size: 20px;
+}
+.group button{
+  width: 150px;
+  height: auto;
+  padding: 8px 0;
+  margin-top: 20px;
+  font-size: 15px;
+  background-color: rgb(92, 90, 94);
+  color: white;
+}
+.group button:hover{
+   background-color: rgb(0, 0, 0);
+  color: white;
+}
+.heading{
+  margin-top: 20px;
+  font-size: 3vmax;
+  text-align: center;
+}
+@media (max-width: 600px) {
+  .card-container{
+    display: flex;
+    height: 230px;
+  }
+  h1{
+    font-size: 20px;
+  }
+  .group {
+    display: flex;
+    height: auto;
+  }
+  .group p {
+    font-size: 16px;
+  }
+  .card{
+    align-items: center;
+
+  }
+  .card img{
+  width: 100px;
+  height: 100px;
+  background-color: black;
+}
+}
+@media (max-width: 768px) {
+  .card-container{
+    display: flex;
+  }
+  .group {
+    display: flex;
+    height: auto;
+  }
+  .group p {
+    font-size: 2.5vmax;
+  }
+  .card{
+    align-items: center;
+
+  }
+  .card img{
+  width: 100px;
+  height: 100px;
+  background-color: black;
+}
+}
